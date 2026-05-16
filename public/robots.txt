@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /settings
+Disallow: /watchlist
+Disallow: /my-lists
+Disallow: /following
+
+Sitemap: https://rateeverything-8a8f0.web.app/sitemap.xml

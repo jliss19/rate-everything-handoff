@@ -1,0 +1,44 @@
+{
+  "rules": {
+    "ratings": {
+      ".read": true,
+      ".write": "auth != null",
+      ".indexOn": ["userId", "itemId"]
+    },
+    "forums": {
+      ".read": true,
+      ".write": "auth != null",
+      ".indexOn": ["userid"]
+    },
+    "items": {
+      ".read": true,
+      ".write": "auth != null",
+      ".indexOn": ["pageid", "creatorId"]
+    },
+    "users": {
+      ".read": true,
+      ".write": "auth != null",
+      ".indexOn": ["email"]
+    },
+    "lists": {
+      ".read": true,
+      ".write": "auth != null",
+      ".indexOn": ["userId"]
+    },
+    "watchlists": {
+      "$userId": {
+        ".read": "auth != null && auth.uid === $userId",
+        ".write": "auth != null && auth.uid === $userId"
+      }
+    },
+    "follows": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "itemRequests": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      ".indexOn": ["userId", "status"]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+Aircraft
+Album
+App
+Artist
+Athlete
+Author
+Artwork
+Biology
+Board Game
+Book
+Brand
+Building
+Car
+Celebrity
+Chemistry
+City
+Clothing
+Comic
+Company
+Concept
+Computer Science
+Country
+Cultural Event
+Device
+Disaster
+Drink
+Economic Concept
+Education
+Election
+Engineering
+Fictional Character
+Food
+Furniture
+Game
+Geographic Feature
+Government
+Historical Event
+Historical Figure
+Holiday
+Idea
+Legal Law
+Landmark
+Mathematics
+Medicine
+Military
+Movie
+Music
+Musician
+Mythology
+Nonprofit
+Organization Type
+Philosophy
+Philosophy Concept
+Physics
+Place
+Political Concept
+Politician
+Profession
+Programming Language
+Psychology
+Region
+Religious Figure
+Religious Organization
+Religion
+Scientific Law
+Scientist
+Ship
+Social Media
+Software
+Song
+Species
+Sport
+Sporting Event
+Sports Team
+Technology
+Theory
+Toy
+TV Show
+Vehicle
+Video Game
+War
+Weapon
+Website

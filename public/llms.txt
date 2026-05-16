@@ -1,0 +1,34 @@
+# RateEverything
+
+> A community-driven platform for rating and reviewing anything — movies, TV shows, music, books, video games, food, restaurants, places, sports, and people.
+
+RateEverything lets users search for items from Wikipedia/Wikidata and rate them on a 1–5 star scale with written reviews. The platform includes category-specific sub-ratings (e.g., Story, Acting, and Visuals for movies), Bayesian-weighted global rankings, community forums with threaded replies, curated user lists, a following/social feed, side-by-side item comparison, and a pairwise "Pick 1!" ranking game.
+
+## Key pages
+
+- [Home](https://rateeverything-8a8f0.web.app/): Top rankings, trending items, community forums, and personalized recommendations
+- [Top Rankings](https://rateeverything-8a8f0.web.app/top-ranked): Bayesian-weighted leaderboard of the 100 highest-rated items
+- [Forum](https://rateeverything-8a8f0.web.app/forum): Community discussions on any topic
+- [Search](https://rateeverything-8a8f0.web.app/search): Search across 10+ categories powered by Wikidata and Wikipedia
+- [Reviews](https://rateeverything-8a8f0.web.app/reviews): Feed of the latest community reviews
+- [Compare](https://rateeverything-8a8f0.web.app/compare): Side-by-side item comparison
+
+## Categories supported
+
+Movies, TV Shows, Music, Books, Video Games, Food, Restaurants, Places, Sports, People
+
+## How ratings work
+
+Items are rated 1–5 stars. Global rankings use a Bayesian weighted rating formula to prevent items with few ratings from dominating:
+
+  WR = (v / (v + m)) × R + (m / (v + m)) × C
+
+Where v = item vote count, R = item average, m = mean vote count across all items, C = global mean rating.
+
+## Tech stack
+
+React 19, TypeScript, Vite, Firebase Realtime Database, Firebase Authentication, Wikidata API, Wikipedia API, Tailwind CSS, shadcn/ui
+
+## Data sources
+
+Item metadata (titles, descriptions, thumbnails) is sourced from Wikidata and Wikipedia via their public APIs. User-submitted custom items are stored in Firebase and reviewed by admins before approval.
